@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-07T17:56:38Z",
+  "repository": "guangee/tulan-tools",
+  "branch": "bin",
+  "manifest_file": "binaries.manifest.json",
+  "rancher_versions_file": "k8s.rancher.versions.json",
+  "github_proxy": "https://gh.coding-space.cn/",
+  "tools": {
+    "kubectl": {
+      "version": "v1.37.3",
+      "install_name": "kubectl",
+      "artifact_type": "binary",
+      "paths": {
+        "linux-amd64": "linux-amd64/kubectl",
+        "linux-arm64": "linux-arm64/kubectl"
+      },
+      "sha256": {
+        "linux-amd64": "9a1b55af2795b25dd288dbef62387db9b5530087ab918d28c6ad067f2e3cb07c",
+        "linux-arm64": "da160b41491cc5c5e575d78bb665810fb900f70fad666d834094b24ec56d304f"
+      }
+    },
+    "docker-compose": {
+      "version": "v5.8.1",
+      "install_name": "docker-compose",
+      "artifact_type": "binary",
+      "paths": {
+        "linux-amd64": "linux-amd64/docker-compose",
+        "linux-arm64": "linux-arm64/docker-compose"
+      },
+      "sha256": {
+        "linux-amd64": "cf2713394ca63900da5d00e0be12045634cea93a504e1ab2f2ae24eed7f2d359",
+        "linux-arm64": "e169103deb35aa6633a78eca0a2a0658275d573dd689a33c839c71badfa00cce"
+      }
+    },
+    "mc": {
+      "version": "RELEASE.2025-08-13T08-35-41Z",
+      "install_name": "mc",
+      "artifact_type": "binary",
+      "paths": {
+        "linux-amd64": "linux-amd64/mc",
+        "linux-arm64": "linux-arm64/mc"
+      },
+      "sha256": {
+        "linux-amd64": "01f866e9c5f9b87c2b09116fa5d7c06695b106242d829a8bb32990c00312e891",
+        "linux-arm64": "14c8c9616cfce4636add161304353244e8de383b2e2752c0e9dad01d4c27c12c"
+      }
+    },
+    "docker": {
+      "version": "29.10.1",
+      "install_name": "docker",
+      "artifact_type": "archive",
+      "archive_format": "tgz",
+      "description": "Docker Engine 静态包（docker + dockerd + containerd）",
+      "paths": {
+        "linux-amd64": "linux-amd64/archives/docker.tar.gz",
+        "linux-arm64": "linux-arm64/archives/docker.tar.gz"
+      },
+      "sha256": {
+        "linux-amd64": "061642059fa7f2ed9b2f04a327a951cff4249585cf04b2661c2a6539197c9962",
+        "linux-arm64": "a38c8a9ef6d17bce07499bfd3a3688542274769dc3b4f75c06ea2705fe65053e"
+      }
+    },
+    "openjdk-8": {
+      "version": "8.0.514+1",
+      "install_name": "openjdk-8",
+      "artifact_type": "archive",
+      "archive_format": "tar.gz",
+      "description": "Eclipse Temurin JDK 8",
+      "paths": {
+        "linux-amd64": "linux-amd64/archives/openjdk-8.tar.gz",
+        "linux-arm64": "linux-arm64/archives/openjdk-8.tar.gz"
+      },
+      "sha256": {
+        "linux-amd64": "27eda854481d20806d918b30cdd417c6bed4fd15882e24f3595dc8ae7fb5d095",
+        "linux-arm64": "41e3284f630ba8d3543e7f7395ae433406bedff926c23ce70a97373aa8930f92"
+      }
+    },
+    "openjdk-11": {
+      "version": "11.0.33+100000001",
+      "install_name": "openjdk-11",
+      "artifact_type": "archive",
+      "archive_format": "tar.gz",
+      "description": "Eclipse Temurin JDK 11",
+      "paths": {
+        "linux-amd64": "linux-amd64/archives/openjdk-11.tar.gz",
+        "linux-arm64": "linux-arm64/archives/openjdk-11.tar.gz"
+      },
+      "sha256": {
+        "linux-amd64": "3119b6dd17543e8e61fd0186f9325414bf2601270bf1edf8a314b9a51c5fb89d",
+        "linux-arm64": "275b8e9f4c8892d6cbe1a2009e39124d46f8a22944c9b5722c81edd327947692"
+      }
+    },
+    "openjdk-17": {
+      "version": "17.0.21+100000002",
+      "install_name": "openjdk-17",
+      "artifact_type": "archive",
+      "archive_format": "tar.gz",
+      "description": "Eclipse Temurin JDK 17",
+      "paths": {
+        "linux-amd64": "linux-amd64/archives/openjdk-17.tar.gz",
+        "linux-arm64": "linux-arm64/archives/openjdk-17.tar.gz"
+      },
+      "sha256": {
+        "linux-amd64": "0b0ac5eab6db6abaec68c9913bcddb31321e5da411c45073d520d9c125e6f7b4",
+        "linux-arm64": "1d808f4b558e9de63d8ba3ead21ffc8b9de204894eff3c19d52c1480aa17cc58"
+      }
+    },
+    "maven": {
+      "version": "3.10.2",
+      "install_name": "mvn",
+      "artifact_type": "archive",
+      "archive_format": "tar.gz",
+      "description": "Apache Maven",
+      "paths": {
+        "linux-amd64": "linux-amd64/archives/apache-maven-bin.tar.gz",
+        "linux-arm64": "linux-arm64/archives/apache-maven-bin.tar.gz"
+      },
+      "sha256": {
+        "linux-amd64": "8ba13121794243e604dbca50439f6ae649ce602675a167129556fd502947b249",
+        "linux-arm64": "8ba13121794243e604dbca50439f6ae649ce602675a167129556fd502947b249"
+      }
+    },
+    "node-16": {
+      "version": "v16.20.2",
+      "install_name": "node-16",
+      "artifact_type": "archive",
+      "archive_format": "tar.gz",
+      "description": "Node.js 16 LTS",
+      "paths": {
+        "linux-amd64": "linux-amd64/archives/node-16.tar.gz",
+        "linux-arm64": "linux-arm64/archives/node-16.tar.gz"
+      },
+      "sha256": {
+        "linux-amd64": "c9193e6c414891694759febe846f4f023bf48410a6924a8b1520c46565859665",
+        "linux-arm64": "b6945fcc9ad220386bb814bfae7137189fd17297f2959a744105e1bee006035a"
+      }
+    },
+    "node-18": {
+      "version": "v18.20.8",
+      "install_name": "node-18",
+      "artifact_type": "archive",
+      "archive_format": "tar.gz",
+      "description": "Node.js 18 LTS",
+      "paths": {
+        "linux-amd64": "linux-amd64/archives/node-18.tar.gz",
+        "linux-arm64": "linux-arm64/archives/node-18.tar.gz"
+      },
+      "sha256": {
+        "linux-amd64": "27a9f3f14d5e99ad05a07ed3524ba3ee92f8ff8b6db5ff80b00f9feb5ec8097a",
+        "linux-arm64": "2e3dfc51154e6fea9fc86a90c4ea8f3ecb8b60acaf7367c4b76691da192571c1"
+      }
+    },
+    "node-20": {
+      "version": "v20.20.2",
+      "install_name": "node-20",
+      "artifact_type": "archive",
+      "archive_format": "tar.gz",
+      "description": "Node.js 20 LTS",
+      "paths": {
+        "linux-amd64": "linux-amd64/archives/node-20.tar.gz",
+        "linux-arm64": "linux-arm64/archives/node-20.tar.gz"
+      },
+      "sha256": {
+        "linux-amd64": "19e56f0825510207dd904f087fe52faa0a4eb6b2aab5f0ea7a33830d04888b8b",
+        "linux-arm64": "47ef73d543ecf6eb19435f6c03a0ac4809b3bf0dd6b26c7c571efc2a6572a74d"
+      }
+    },
+    "node-22": {
+      "version": "v22.23.5",
+      "install_name": "node-22",
+      "artifact_type": "archive",
+      "archive_format": "tar.gz",
+      "description": "Node.js 22 LTS",
+      "paths": {
+        "linux-amd64": "linux-amd64/archives/node-22.tar.gz",
+        "linux-arm64": "linux-arm64/archives/node-22.tar.gz"
+      },
+      "sha256": {
+        "linux-amd64": "c54118104acc524633b5abe106bbf44a53126ec8b4e5fa105cb92b5d7de8a1a1",
+        "linux-arm64": "8bd3dc69eee8f3f226315a80d7d1d4faccf217a4c8fae500168ac2e38f3bdba3"
+      }
+    },
+    "node-24": {
+      "version": "v24.23.0",
+      "install_name": "node-24",
+      "artifact_type": "archive",
+      "archive_format": "tar.gz",
+      "description": "Node.js 24",
+      "paths": {
+        "linux-amd64": "linux-amd64/archives/node-24.tar.gz",
+        "linux-arm64": "linux-arm64/archives/node-24.tar.gz"
+      },
+      "sha256": {
+        "linux-amd64": "87245483164e626bcc267117435d5642609c53df37a26cc51d9545cc9956b49a",
+        "linux-arm64": "bf65da170e4379961830989f2ae8e56cc537797ff836568da955ea66a267a7fd"
+      }
+    }
+  }
+}
